@@ -1,0 +1,8 @@
+dist/
+node_modules/
+__pycache__/
+*.csv
+*.pdf
+.env*
+*.log
+.DS_Store
