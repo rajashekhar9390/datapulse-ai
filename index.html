@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15224a">
+<title>DataPulse AI · Retail quality checks</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#3554e9"/><path d="M5 19h6l4-11 6 20 4-11h6" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="17" r="3" fill="#64ecd2"/></svg>DataPulse<em>AI</em></div>
+    <nav aria-label="Main"><button data-nav="Overview">Overview</button><button data-nav="Row review">Row review</button><button data-nav="Run history">Run history</button></nav>
+    <div class="right"><span class="local"><i></i>Local only</span><button class="primary" data-act="import"><span data-icon="upload"></span>Import CSV</button></div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="top spread">
+    <div><h1 id="title">Quality overview</h1><div class="meta" id="meta"></div></div>
+    <div class="buttons"><button data-act="report"><span data-icon="report"></span>Save report</button><button class="ask" data-act="ask"><span data-icon="spark"></span>Ask Pulse</button></div>
+  </div>
+  <div id="panel"></div>
+  <footer class="spread"><span>DataPulse AI &nbsp; / &nbsp; Retail reconciliation</span><div class="buttons"><button class="link" data-act="rules">How checks work</button><button class="link" data-act="sample">Load sample</button></div></footer>
+</main>
+<dialog aria-labelledby="heading" id="modal"><div class="spread"><h2 id="heading"></h2><button data-act="close" aria-label="Close" class="close">×</button></div><div id="body"></div><p id="error" role="alert"></p></dialog>
+<section id="print"></section>
+<div id="notice" role="status" hidden></div>
+<script src="engine.js"></script>
+<script src="model.js"></script>
+<script src="assistant.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
